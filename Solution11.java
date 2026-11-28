@@ -28,6 +28,7 @@ import java.util.Arrays;
  * 输出：[[0,0,0]]
  * 解释：唯一可能的三元组和为 0 。
  */
+// Code review by Fahad (2024130122): 修复正确，测试用暴力解法对比，设计很好。建议：可在循环开始处加入 if (nums[first] > 0) break; 进行剪枝，减少不必要的循环。
 class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
         int n = nums.length;
